@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "name": {
+    "zh-CN": "樱岛麻衣 · Live2D 角色扩展包",
+    "zh-TW": "櫻島麻衣 · Live2D 角色擴充包",
+    "en": "Mai Sakurajima · Live2D Character Pack",
+    "ja": "桜島麻衣 · Live2D キャラクターパック",
+    "ko": "사쿠라지마 마이 · Live2D 캐릭터 팩"
+  },
+  "description": "44-part native RGBA Live2D character pack for LangCore Live2D Studio.",
+  "author": "galanime",
+  "license": "Personal non-commercial use",
+  "characters": [
+    {
+      "id": "sakurajima-mai",
+      "pack": "characters/sakurajima-mai/pack.json"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "id": "sakurajima-mai",
+  "creator": {
+    "name": "galanime",
+    "url": "https://github.com/galanime"
+  },
+  "order": 100,
+  "accent": "#6E63A8",
+  "assetBase": ".",
+  "rig": "rig.json",
+  "avatar": {
+    "candidates": [
+      "avatar.png",
+      "parts/face_base.png"
+    ],
+    "badgeStyle": "portrait"
+  },
+  "render": {
+    "bangsShadow": {
+      "alpha": 0.14,
+      "offsetY": 7
+    },
+    "lashBend": true
+  },
+  "license": "Personal non-commercial use (user-supplied artwork)",
+  "i18n": {
+    "zh-CN": {
+      "name": "樱岛麻衣",
+      "studioTitle": "樱岛麻衣 Studio",
+      "tagline": "制服兔耳夹 · 44 件精模",
+      "featureHint": "兔耳发夹、红色领带、百褶裙与长发随动作自然摆动",
+      "keywords": "樱岛麻衣 麻衣 学姐 mai sakurajima 兔耳发夹 制服 换角色 switch character"
+    },
+    "zh-TW": {
+      "name": "櫻島麻衣",
+      "studioTitle": "櫻島麻衣 Studio",
+      "tagline": "制服兔耳夾 · 44 件精模",
+      "featureHint": "兔耳髮夾、紅色領帶、百褶裙與長髮隨動作自然擺動",
+      "keywords": "櫻島麻衣 麻衣 學姐 mai sakurajima 兔耳髮夾 制服 換角色 switch character"
+    },
+    "en": {
+      "name": "Mai Sakurajima",
+      "studioTitle": "Mai Sakurajima Studio",
+      "tagline": "Bunny Hairpin · 44 Parts",
+      "featureHint": "Bunny hairpin, red necktie, pleated skirt & long hair sway naturally",
+      "keywords": "mai sakurajima bunny hairpin school uniform blazer switch character"
+    },
+    "ja": {
+      "name": "桜島麻衣",
+      "studioTitle": "桜島麻衣 Studio",
+      "tagline": "うさ耳ピン · 44パーツ",
+      "featureHint": "うさ耳ヘアピン・赤いネクタイ・プリーツスカートとロングヘアが揺れる",
+      "keywords": "桜島麻衣 麻衣 先輩 mai うさ耳ピン 制服 キャラ切替"
+    },
+    "ko": {
+      "name": "사쿠라지마 마이",
+      "studioTitle": "사쿠라지마 마이 Studio",
+      "tagline": "토끼핀 교복 · 44파츠",
+      "featureHint": "토끼 머리핀, 빨간 넥타이, 플리츠 스커트와 긴 머리가 자연스럽게 흔들립니다",
+      "keywords": "사쿠라지마 마이 마이 선배 토끼핀 교복 캐릭터 전환"
+    }
+  }
+}
